@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+<meta charset="UTF-8">
+<title>Shay-Lost.Gear</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="menu">
+    <h1>Shay-Lost.Gear</h1>
+    <p>מצא את כל הציוד הגיימינג של שי!</p>
+    <button id="startBtn">התחל משחק</button>
+    <p>קרדיט ליוצר: <a href="https://www.tiktok.com/@YOUR_TIKTOK" target="_blank">שי גיימר</a></p>
+</div>
+<canvas id="gameCanvas"></canvas>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+<script src="js/player.js"></script>
+<script src="js/items.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
